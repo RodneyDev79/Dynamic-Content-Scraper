@@ -1,0 +1,23 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated data and output
+/data/
+debug.html
+
+# Local environment variables
+# This file can contain sensitive information and should not be committed.
+.env
+
+# IDE/Editor specific files
+.vscode/
+
+# macOS specific files
+.DS_Store
+
+# Local drivers directory
+/drivers/

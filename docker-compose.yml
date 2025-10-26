@@ -1,0 +1,12 @@
+services:
+  scraper:
+    build: .
+    environment:
+      # These variables will be substituted from the .env file or shell environment
+      - RUNNING_IN_DOCKER=true
+      - JOB_QUERY=${JOB_QUERY:-Python Developer}
+      - JOB_LOCATION=${JOB_LOCATION:-New York, NY}
+    # Map a local 'data' directory to the '/app/data' directory in the container.
+    # This ensures the SQLite database and any debug files are saved on your host machine.
+    volumes:
+      - ./data:/app/data
